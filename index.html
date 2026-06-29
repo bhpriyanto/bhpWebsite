@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Name | Portfolio</title>
+    <meta name="description" content="A modern personal portfolio page with featured projects and contact details." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav container">
+        <a href="#home" class="brand">Your Name</a>
+        <div class="nav-links">
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <div class="hero-content container" id="home">
+        <div class="hero-text">
+          <p class="eyebrow">Frontend Developer • Problem Solver</p>
+          <h1>Hi, I’m Your Name.</h1>
+          <p class="bio">
+            I create thoughtful digital experiences that blend clean design,
+            smart functionality, and a strong sense of purpose.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">View Projects</a>
+            <a class="btn secondary" href="#contact">Let’s Connect</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <h2>At a glance</h2>
+          <ul>
+            <li>5+ years building for the web</li>
+            <li>Focused on performance and accessibility</li>
+            <li>Passionate about storytelling through design</li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section container" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Featured Work</p>
+          <h2>Projects I’m proud of</h2>
+          <p>
+            These sample projects reflect the kind of thoughtful, user-centered work I enjoy creating.
+          </p>
+        </div>
+
+        <div class="project-grid">
+          <article class="card reveal">
+            <h3>TaskFlow Pro</h3>
+            <p>
+              A productivity dashboard for teams that need calm, beautiful task management.
+            </p>
+            <ul>
+              <li>React</li>
+              <li>UI systems</li>
+              <li>Custom analytics</li>
+            </ul>
+            <a href="#contact">Request a demo</a>
+          </article>
+
+          <article class="card reveal">
+            <h3>Northstar Studio</h3>
+            <p>
+              A portfolio site experience designed to make creative work feel immersive and memorable.
+            </p>
+            <ul>
+              <li>Web design</li>
+              <li>Animation</li>
+              <li>Content strategy</li>
+            </ul>
+            <a href="#contact">Discuss a build</a>
+          </article>
+
+          <article class="card reveal">
+            <h3>Greenline Finance</h3>
+            <p>
+              A modern fintech landing page that turns complex ideas into clarity and trust.
+            </p>
+            <ul>
+              <li>Landing pages</li>
+              <li>Conversion focus</li>
+              <li>Responsive layout</li>
+            </ul>
+            <a href="#contact">Explore the concept</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="container contact-box reveal">
+          <p class="eyebrow">Let’s Connect</p>
+          <h2>Ready to build something meaningful?</h2>
+          <p>
+            I’m available for freelance projects, collaborations, and full-time opportunities.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="mailto:hello@yourname.com">Email Me</a>
+            <a class="btn secondary" href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Your Name. Crafted with care.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
